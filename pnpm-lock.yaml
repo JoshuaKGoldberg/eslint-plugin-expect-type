@@ -232,8 +232,8 @@ importers:
         specifier: 0.10.0
         version: 0.10.0
       create-typescript-app:
-        specifier: 2.87.18
-        version: 2.87.18(bingo-systems@0.9.1)(supports-color@7.2.0)(typescript@6.0.3)
+        specifier: 2.89.0
+        version: 2.89.0(bingo-systems@0.9.1)(supports-color@7.2.0)(typescript@6.0.3)
       cspell:
         specifier: 10.5.2
         version: 10.5.2
@@ -2101,8 +2101,8 @@ packages:
       typescript:
         optional: true
 
-  create-typescript-app@2.87.18:
-    resolution: {integrity: sha512-oU5urNPnKgIJzik5wtiZ29mrWRwfkaGghDQEADQo8+aOemY3IHWi6vRm3Sv+d+c8umllndRcwzfwIu3HsFv/sA==}
+  create-typescript-app@2.89.0:
+    resolution: {integrity: sha512-igstLNUyDXpKnI5bGXSKzi1WILGJpH6PFr+AtriY4tC8AmpFi3t/rO6/c6cph3Tv6Gdah3xjUGi5AM5XKL8+TQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -2314,6 +2314,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -6133,7 +6134,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  create-typescript-app@2.87.18(bingo-systems@0.9.1)(supports-color@7.2.0)(typescript@6.0.3):
+  create-typescript-app@2.89.0(bingo-systems@0.9.1)(supports-color@7.2.0)(typescript@6.0.3):
     dependencies:
       '@prettier/sync': 0.6.1(prettier@3.10.1)
       '@typescript-eslint/typescript-estree': 8.74.0(supports-color@7.2.0)(typescript@6.0.3)
