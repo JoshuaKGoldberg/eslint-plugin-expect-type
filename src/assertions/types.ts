@@ -7,7 +7,7 @@ export interface Assertions {
 	readonly errorLines: ReadonlySet<number>;
 
 	/**
-	 * Syntax Errors
+	 * Assertion comments that could not be parsed.
 	 */
 	readonly syntaxErrors: readonly SyntaxError[];
 
