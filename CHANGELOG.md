@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.8.0](https://github.com/JoshuaKGoldberg/eslint-plugin-expect-type/compare/v0.7.3...v0.8.0) (2026-12-25)
+
+### Features
+
+- raise the minimum Node.js version to 22.22.2 ([#901](https://github.com/JoshuaKGoldberg/eslint-plugin-expect-type/issues/901)) ([83d77a1](https://github.com/JoshuaKGoldberg/eslint-plugin-expect-type/commit/83d77a19f4dacbb6476795551f3ac4c1ad1cb3d2)), closes [#900](https://github.com/JoshuaKGoldberg/eslint-plugin-expect-type/issues/900), references [#899](https://github.com/JoshuaKGoldberg/eslint-plugin-expect-type/issues/899)
+
 ## [0.7.3](https://github.com/JoshuaKGoldberg/eslint-plugin-expect-type/compare/v0.7.2...v0.7.3) (2026-11-24)
 
 ### Bug Fixes
