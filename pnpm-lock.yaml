@@ -232,8 +232,8 @@ importers:
         specifier: 0.10.0
         version: 0.10.0
       create-typescript-app:
-        specifier: 2.93.0
-        version: 2.93.0(bingo-systems@0.10.2)(supports-color@7.2.0)(typescript@6.0.3)
+        specifier: 2.94.2
+        version: 2.94.2(bingo-systems@0.10.2)(supports-color@7.2.0)(typescript@6.0.3)
       cspell:
         specifier: 10.7.0
         version: 10.7.0
@@ -2037,8 +2037,8 @@ packages:
       typescript:
         optional: true
 
-  create-typescript-app@2.93.0:
-    resolution: {integrity: sha512-ZkIqi8+t35t9jnl73UJEgz5C96dCIOOeFCNoq0N3E2B5iKtMQdYHuxVwdc3LGOqKSCHhLFL+IRFE/85rvpZCMA==}
+  create-typescript-app@2.94.2:
+    resolution: {integrity: sha512-ZvwKkJCX0p6VpJrcTyAtiy+/ijnL586U5QQ/n8VnuGjlIqQ7IKSvOZdKu1WdnCr2LXRSOuhxyUkO/kMTaCGyKQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -2606,8 +2606,8 @@ packages:
   git-url-parse@17.0.0:
     resolution: {integrity: sha512-S14YxdqBBTngZy0tQUMYqncr+l+OE3Y48KTvXHaxjB4Pha2FtH4Z5Aux/QeoWTqm4zj9JX6Qn46R4eZiLB+McA==}
 
-  github-default-labels@0.1.2:
-    resolution: {integrity: sha512-mJb8iTYEAhkxB/Czv8d2OwxNn38p72ZZEkyfIJKc01SBMx0P8AymmkPr+ZTWtRUKdOVkZzV65377eTgxkSwrQA==}
+  github-default-labels@0.2.0:
+    resolution: {integrity: sha512-N9gotA0zYTjaQzDvssTAAopMgm3mSnekQNorr539Z85V/gE5HLBod9eErM9WNEn+R2aEDjvsH1DQmp2Z/xqtew==}
     engines: {node: '>=18.12.0'}
 
   github-slugger@2.0.0:
@@ -5942,7 +5942,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  create-typescript-app@2.93.0(bingo-systems@0.10.2)(supports-color@7.2.0)(typescript@6.0.3):
+  create-typescript-app@2.94.2(bingo-systems@0.10.2)(supports-color@7.2.0)(typescript@6.0.3):
     dependencies:
       '@prettier/sync': 0.6.1(prettier@3.10.1)
       '@typescript-eslint/typescript-estree': 8.77.0(supports-color@7.2.0)(typescript@6.0.3)
@@ -5954,7 +5954,7 @@ snapshots:
       cspell-populate-words: 0.4.0
       execa: 10.2.1
       git-url-parse: 17.0.0
-      github-default-labels: 0.1.2
+      github-default-labels: 0.2.0
       html-to-text: 10.0.1
       image-size: 2.2.0
       input-from-file: 0.10.0(bingo@0.18.1)
@@ -6659,7 +6659,7 @@ snapshots:
     dependencies:
       git-up: 9.0.0
 
-  github-default-labels@0.1.2: {}
+  github-default-labels@0.2.0: {}
 
   github-slugger@2.0.0: {}
 
