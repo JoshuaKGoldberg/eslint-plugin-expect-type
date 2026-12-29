@@ -229,8 +229,8 @@ importers:
         specifier: 1.6.28
         version: 1.6.28(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)(vitest@5.1.0)
       console-fail-test:
-        specifier: 0.10.0
-        version: 0.10.0
+        specifier: 0.11.1
+        version: 0.11.1
       create-typescript-app:
         specifier: 2.94.2
         version: 2.94.2(bingo-systems@0.10.2)(supports-color@7.2.0)(typescript@6.0.3)
@@ -2094,8 +2094,8 @@ packages:
   confbox@0.3.2:
     resolution: {integrity: sha512-ZUAKhKlkCOrIGKc8cj7zek9s9z1mveHif/25nUshI2BzCRzF7KH7KHa+Lnh2ubq+e1tIlaFuP763mzW4qVoehg==}
 
-  console-fail-test@0.10.0:
-    resolution: {integrity: sha512-a5EIcR/pka309Dw94NjU+DB35UhEJvmFTTkVYnOg7/vODzD9ILrCvxr94xXyuAeZBZnKuFmuUTRhTyuIWKykgA==}
+  console-fail-test@0.11.1:
+    resolution: {integrity: sha512-7Qpzl8SLbBPWLg377U3Z/FhooTdT9b6MW220cXYQzkjl44BJ+2oLIgh2NIsbfGWAH6DSC9GQGrtsummquhvu6g==}
     engines: {node: '>=20.19.0'}
 
   content-type@3.1.1:
@@ -6068,7 +6068,7 @@ snapshots:
 
   confbox@0.3.2: {}
 
-  console-fail-test@0.10.0: {}
+  console-fail-test@0.11.1: {}
 
   content-type@3.1.1: {}
 
